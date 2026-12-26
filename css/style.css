@@ -878,10 +878,6 @@ nav a span {
     gap: 24px;
   }
 
-  .orbit-scene {
-    width: 220px;
-    height: 220px;
-  }
 }
 
 @media (max-width: 600px) {
@@ -1011,10 +1007,6 @@ nav a span {
     flex-basis: 100%;
   }
 
-  .orbit-scene {
-    width: 150px;
-    height: 150px;
-  }
 }
 
 /* Sorotan teks saat diblok kursor */
