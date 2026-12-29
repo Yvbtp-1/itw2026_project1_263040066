@@ -9,7 +9,7 @@
   --primary-hover: #a83318;
   --border-color: #d4d3cc;
   --header-bg: rgba(245, 243, 237, 0.94);
-  --display-font: Impact, "Arial Narrow", "Helvetica Neue", sans-serif;
+  --display-font:"Anton",Impact, "Arial Narrow", "Helvetica Neue", sans-serif;
   --mono-font: "Consolas", "Courier New", monospace;
   --radius: 4px;
 }
@@ -314,6 +314,7 @@ nav a span {
   display: grid;
   place-items: center;
   transform-style: preserve-3d;
+
 }
 
 .orbit-core {
